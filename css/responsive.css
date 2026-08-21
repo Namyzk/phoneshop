@@ -1,0 +1,135 @@
+/* Responsive Breakpoints - Media Queries for 1920px, 1440px, 1200px, 992px, 768px, 576px, 375px */
+
+/* 1920px Ultra-Wide Screen Optimizations */
+@media (min-width: 1920px) {
+  .container {
+    max-width: 1600px;
+  }
+  .products-grid-4 {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+/* 1440px Desktop Standard */
+@media (max-width: 1440px) {
+  .container {
+    max-width: 1280px;
+  }
+}
+
+/* 1200px Laptop Screens */
+@media (max-width: 1200px) {
+  .products-grid-4 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .catalog-layout {
+    grid-template-columns: 240px 1fr;
+  }
+  .cart-layout, .checkout-layout {
+    grid-template-columns: 1fr 320px;
+  }
+}
+
+/* 992px Tablet Landscape */
+@media (max-width: 992px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+  .side-banners {
+    flex-direction: row;
+  }
+  .catalog-layout {
+    grid-template-columns: 1fr;
+  }
+  aside.filter-sidebar {
+    position: static;
+  }
+  .cart-layout, .checkout-layout, .profile-layout, .admin-layout {
+    grid-template-columns: 1fr;
+  }
+  .product-detail-grid {
+    grid-template-columns: 1fr;
+  }
+  .products-grid-4 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .news-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 768px Tablet Portrait & Mobile Large */
+@media (max-width: 768px) {
+  :root {
+    --header-height: auto;
+  }
+  .main-header-content {
+    flex-direction: column;
+    height: auto;
+    padding: 0.85rem 0;
+  }
+  form.search-form {
+    width: 100%;
+    max-width: 100%;
+  }
+  .header-actions {
+    width: 100%;
+    justify-content: space-around;
+  }
+  .products-grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+  .news-grid {
+    grid-template-columns: 1fr;
+  }
+  .reviews-summary {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 576px Mobile Standard */
+@media (max-width: 576px) {
+  .products-grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+  }
+  .product-card {
+    padding: 0.75rem;
+  }
+  .product-title {
+    font-size: 0.84375rem;
+  }
+  .price-current {
+    font-size: 0.9375rem;
+  }
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+  .detail-buy-actions {
+    flex-direction: column;
+  }
+  .form-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 375px Small Mobile Screen */
+@media (max-width: 375px) {
+  .products-grid-4 {
+    grid-template-columns: 1fr;
+  }
+  .brand-logo {
+    font-size: 1.25rem;
+  }
+  .flash-sale-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

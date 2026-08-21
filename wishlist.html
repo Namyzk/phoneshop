@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi" itemscope itemtype="https://schema.org/WebPage">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Danh Sách Yêu Thích - PhoneShop</title>
+
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/products.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+  <link rel="stylesheet" href="/css/animation.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container main-header-content">
+      <a href="/index.html" class="brand-logo"><mark>PHONE</mark>SHOP</a>
+      <a href="/cart.html" class="action-item">
+        <span>Giỏ hàng</span>
+        <span class="badge-count" id="cartBadgeCount">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top: 2rem; padding-bottom: 3rem;">
+    <nav class="breadcrumb-nav">
+      <ol>
+        <li><a href="/index.html">Trang chủ</a></li>
+        <li><span>Sản phẩm yêu thích</span></li>
+      </ol>
+    </nav>
+
+    <h1 style="font-size: 1.75rem; font-weight: 800; margin-bottom: 1.5rem; color: var(--secondary);">
+      Sản Phẩm Đã Lưu Yêu Thích
+    </h1>
+
+    <div id="wishlistEmpty" style="display: none; text-align: center; padding: 4rem; background: #fff; border-radius: 16px;">
+      <div style="font-size: 4rem; margin-bottom: 1rem;">❤️</div>
+      <p style="font-size: 1.125rem; font-weight: 700; color: var(--text-muted);">Bạn chưa chọn lưu sản phẩm yêu thích nào.</p>
+      <a href="/products.html" class="btn btn-primary" style="margin-top: 1rem;">Khám Phá Điện Thoại Ngay</a>
+    </div>
+
+    <div class="products-grid-4" id="wishlistGrid">
+      <!-- Populated via wishlist.js -->
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <p>© 2026 PhoneShop Việt Nam. Semantic HTML5 & CSS3 thuần chuẩn SEO.</p>
+    </div>
+  </footer>
+
+  <script src="/js/app.js"></script>
+  <script src="/js/wishlist.js"></script>
+</body>
+</html>

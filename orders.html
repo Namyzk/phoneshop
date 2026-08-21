@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi" itemscope itemtype="https://schema.org/WebPage">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lịch Sử Đơn Hàng - PhoneShop</title>
+
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/profile.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+  <link rel="stylesheet" href="/css/animation.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container main-header-content">
+      <a href="/index.html" class="brand-logo"><mark>PHONE</mark>SHOP</a>
+      <a href="/products.html" class="btn btn-outline btn-sm">Mua sắm thêm</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb-nav">
+      <ol>
+        <li><a href="/index.html">Trang chủ</a></li>
+        <li><a href="/profile.html">Hồ sơ</a></li>
+        <li><span>Lịch sử đơn hàng</span></li>
+      </ol>
+    </nav>
+
+    <div class="profile-layout">
+      <!-- Sidebar -->
+      <aside class="profile-sidebar">
+        <div class="profile-user-summary">
+          <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=120&auto=format&fit=crop&q=80" alt="Avatar" class="profile-avatar-large" id="profileUserAvatar" />
+          <div class="profile-user-info">
+            <h3 id="profileUserName">Nguyễn Văn An</h3>
+            <p id="profileUserEmail">nguyenvanan@gmail.com</p>
+          </div>
+        </div>
+
+        <nav class="profile-nav-menu">
+          <a href="/profile.html" class="profile-nav-link">👤 Thông tin tài khoản</a>
+          <a href="/orders.html" class="profile-nav-link active">📦 Đơn hàng của tôi</a>
+          <a href="/wishlist.html" class="profile-nav-link">❤️ Sản phẩm yêu thích</a>
+        </nav>
+      </aside>
+
+      <!-- Main Section -->
+      <section class="profile-main-content">
+        <h2 style="font-size: 1.5rem; font-weight: 800; margin-bottom: 1.5rem; padding-bottom: 0.75rem; border-bottom: 1px solid var(--border-color);">
+          Đơn Hàng Của Tôi
+        </h2>
+
+        <div class="orders-list-wrapper" id="ordersHistoryList">
+          <!-- Dynamically populated via profile.js -->
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <p>© 2026 PhoneShop Việt Nam. Semantic HTML5 & CSS3 thuần chuẩn SEO.</p>
+    </div>
+  </footer>
+
+  <script src="/js/app.js"></script>
+  <script src="/js/profile.js"></script>
+</body>
+</html>

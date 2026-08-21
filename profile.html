@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi" itemscope itemtype="https://schema.org/WebPage">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hồ Sơ Cá Nhân - PhoneShop</title>
+
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/profile.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+  <link rel="stylesheet" href="/css/animation.css" />
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <aside class="top-bar">
+    <div class="container">
+      <span>🎉 Thành viên Smarter VIP - Hạng Bạc</span>
+    </div>
+  </aside>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container main-header-content">
+      <a href="/index.html" class="brand-logo"><mark>PHONE</mark>SHOP</a>
+      <nav class="header-actions">
+        <a href="/cart.html" class="action-item">
+          <span>Giỏ hàng</span>
+          <span class="badge-count" id="cartBadgeCount">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb-nav">
+      <ol>
+        <li><a href="/index.html">Trang chủ</a></li>
+        <li><span>Hồ sơ tài khoản</span></li>
+      </ol>
+    </nav>
+
+    <div class="profile-layout">
+      <!-- Profile Sidebar -->
+      <aside class="profile-sidebar">
+        <div class="profile-user-summary">
+          <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=120&auto=format&fit=crop&q=80" alt="Avatar" class="profile-avatar-large" id="profileUserAvatar" />
+          <div class="profile-user-info">
+            <h3 id="profileUserName">Nguyễn Văn An</h3>
+            <p id="profileUserEmail">nguyenvanan@gmail.com</p>
+          </div>
+        </div>
+
+        <nav class="profile-nav-menu">
+          <a href="/profile.html" class="profile-nav-link active">👤 Thông tin tài khoản</a>
+          <a href="/orders.html" class="profile-nav-link">📦 Đơn hàng của tôi</a>
+          <a href="/wishlist.html" class="profile-nav-link">❤️ Sản phẩm yêu thích</a>
+          <a href="#" class="profile-nav-link" id="logoutBtn" style="color: var(--danger);">🚪 Đăng xuất</a>
+        </nav>
+      </aside>
+
+      <!-- Profile Main Section -->
+      <section class="profile-main-content">
+        <h2 style="font-size: 1.5rem; font-weight: 800; margin-bottom: 1.5rem; padding-bottom: 0.75rem; border-bottom: 1px solid var(--border-color);">
+          Thông Tin Cá Nhân
+        </h2>
+
+        <form id="profileEditForm">
+          <div class="form-group">
+            <label for="editName">Họ và tên</label>
+            <input type="text" id="editName" value="Nguyễn Văn An" required />
+          </div>
+
+          <div class="form-group">
+            <label for="editPhone">Số điện thoại liên hệ</label>
+            <input type="tel" id="editPhone" value="0912345678" required />
+          </div>
+
+          <div class="form-group">
+            <label for="editAddress">Địa chỉ mặc định nhận hàng</label>
+            <input type="text" id="editAddress" value="72 Lê Thánh Tôn, Quận 1, TP. Hồ Chí Minh" required />
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-md" style="margin-top: 1rem;">
+            Cập Nhật Thông Tin
+          </button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <p>© 2026 PhoneShop Việt Nam. Semantic HTML5 & CSS3 thuần chuẩn SEO.</p>
+    </div>
+  </footer>
+
+  <script src="/js/app.js"></script>
+  <script src="/js/profile.js"></script>
+</body>
+</html>

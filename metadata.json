@@ -1,0 +1,6 @@
+{
+  "name": "PhoneShop",
+  "description": "Cửa hàng bán điện thoại trực tuyến chuyên nghiệp với HTML5 Semantic, CSS3, Vanilla JavaScript, chuẩn SEO và AI-search schema JSON-LD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

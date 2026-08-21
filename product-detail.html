@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="vi" itemscope itemtype="https://schema.org/Product">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="detailPageTitle">Chi Tiết Sản Phẩm - PhoneShop</title>
+  <meta name="description" id="detailMetaDesc" content="Mua điện thoại chính hãng đầy đủ bảo hành, trả góp 0%, ưu đãi quà tặng kèm hấp dẫn." />
+
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/product-detail.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+  <link rel="stylesheet" href="/css/animation.css" />
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <aside class="top-bar">
+    <div class="container">
+      <span>🎉 Tặng quà tai nghe Bluetooth không dây khi mua điện thoại hôm nay!</span>
+      <nav class="top-bar-links">
+        <a href="/news.html">Tin tức</a>
+        <a href="/contact.html">Cửa hàng</a>
+        <a href="tel:18006868">1800.6868</a>
+      </nav>
+    </div>
+  </aside>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container main-header-content">
+      <a href="/index.html" class="brand-logo"><mark>PHONE</mark>SHOP</a>
+      <form class="search-form" id="globalSearchForm">
+        <div class="search-input-wrapper">
+          <input type="search" id="globalSearchInput" placeholder="Bạn cần tìm iPhone 16, Galaxy S25, Xiaomi..." autocomplete="off" />
+          <button type="submit" class="search-btn">Tìm</button>
+        </div>
+        <div class="search-results-popover" id="searchResultsPopover"></div>
+      </form>
+
+      <nav class="header-actions">
+        <a href="/compare.html" class="action-item">
+          <span>So sánh</span>
+          <span class="badge-count" id="compareBadgeCount">0</span>
+        </a>
+        <a href="/wishlist.html" class="action-item">
+          <span>Yêu thích</span>
+          <span class="badge-count" id="wishlistBadgeCount">0</span>
+        </a>
+        <a href="/cart.html" class="action-item">
+          <span>Giỏ hàng</span>
+          <span class="badge-count" id="cartBadgeCount">0</span>
+        </a>
+        <a href="/profile.html" class="user-nav-profile">
+          <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=100&auto=format&fit=crop&q=80" alt="Avatar" class="user-avatar-img" id="userNavAvatar" />
+          <span id="userNavName">Tài khoản</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb-nav">
+      <ol>
+        <li><a href="/index.html">Trang chủ</a></li>
+        <li><a href="/products.html">Sản phẩm</a></li>
+        <li><span id="breadcrumbProductName">Đang tải...</span></li>
+      </ol>
+    </nav>
+
+    <!-- Product Detail Main Layout -->
+    <section class="product-detail-grid">
+      <!-- Gallery Column -->
+      <div class="gallery-container">
+        <figure class="main-image-zoom-box" id="mainImageContainer">
+          <img id="detailMainImg" src="" alt="Phone Product Image" itemprop="image" />
+        </figure>
+
+        <div class="thumbnails-row" id="detailThumbsRow"></div>
+      </div>
+
+      <!-- Info Column -->
+      <article class="product-info-col">
+        <h1 class="detail-title" id="detailName" itemprop="name">Đang tải...</h1>
+
+        <div class="detail-meta-row">
+          <span>Thương hiệu: <strong id="detailBrand" itemprop="brand">Apple</strong></span>
+          <span>Đánh giá: ★ <strong id="detailRating">4.9</strong>/5</span>
+          <span>Đã bán: <strong id="detailSold">1200</strong></span>
+        </div>
+
+        <div class="detail-price-box" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+          <span class="detail-price-current" id="detailPrice" itemprop="price">0₫</span>
+          <span class="detail-price-old" id="detailOldPrice">0₫</span>
+          <meta itemprop="priceCurrency" content="VND" />
+        </div>
+
+        <!-- Color Selection -->
+        <div class="variant-selection-group">
+          <span class="variant-label">Chọn Màu Sắc:</span>
+          <div class="variant-chips-wrapper" id="colorChipsWrapper"></div>
+        </div>
+
+        <!-- ROM Selection -->
+        <div class="variant-selection-group">
+          <span class="variant-label">Dung Lượng Bộ Nhớ:</span>
+          <div class="variant-chips-wrapper" id="memoryChipsWrapper"></div>
+        </div>
+
+        <!-- Promo Box -->
+        <div class="promo-box">
+          <h3 class="promo-box-title">🎁 Khuyến Mãi Đặc Biệt Khi Mua Ngay</h3>
+          <ul class="promo-list">
+            <li>✓ Giảm thêm 500.000₫ khi thanh toán qua VNPay-QR / MoMo</li>
+            <li>✓ Tặng Củ Sạc Nhanh 30W Chính Hãng trị giá 450.000₫</li>
+            <li>✓ Tặng Dán Màn Hình Cường Lực Cao Cấp Miễn Phí</li>
+            <li>✓ Hỗ trợ Trả Góp 0% Lãi Suất qua thẻ tín dụng hơn 25 ngân hàng</li>
+          </ul>
+        </div>
+
+        <!-- Buy Actions -->
+        <div class="detail-buy-actions">
+          <button class="btn btn-primary btn-lg" id="detailBuyNowBtn">
+            MUA NGAY (Giao Nhanh 1H)
+          </button>
+          <button class="btn btn-outline btn-lg" id="detailAddToCartBtn">
+            + THÊM VÀO GIỎ
+          </button>
+        </div>
+      </article>
+    </section>
+
+    <!-- Technical Specs & Reviews Tabs -->
+    <section class="detail-tabs-container">
+      <header class="tabs-header">
+        <button class="tab-btn active" onclick="switchDetailTab('specs')">Thông Số Kỹ Thuật</button>
+        <button class="tab-btn" onclick="switchDetailTab('desc')">Mô Tả Sản Phẩm</button>
+        <button class="tab-btn" onclick="switchDetailTab('reviews')">Đánh Giá & Bình Luận</button>
+      </header>
+
+      <!-- Tab Specs -->
+      <div class="tab-content active" id="tab-specs">
+        <table class="specs-table">
+          <tbody>
+            <tr><th>Màn hình</th><td id="specScreen">N/A</td></tr>
+            <tr><th>Chipset / CPU</th><td id="specChip">N/A</td></tr>
+            <tr><th>Dung lượng RAM</th><td id="specRam">N/A</td></tr>
+            <tr><th>Bộ nhớ trong (ROM)</th><td id="specRom">N/A</td></tr>
+            <tr><th>Camera sau & trước</th><td id="specCamera">N/A</td></tr>
+            <tr><th>Dung lượng Pin & Sạc</th><td id="specBattery">N/A</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Tab Description -->
+      <div class="tab-content" id="tab-desc">
+        <article id="detailFullDescription" style="line-height: 1.8; color: var(--text-main);">
+          <p>Mô tả chi tiết sản phẩm chính hãng...</p>
+        </article>
+      </div>
+
+      <!-- Tab Reviews -->
+      <div class="tab-content" id="tab-reviews">
+        <div class="reviews-summary">
+          <div class="score-box">
+            <div class="score-number" id="reviewScoreNum">4.9</div>
+            <div class="stars-row">★★★★★</div>
+            <p style="font-size: 0.8125rem; color: var(--text-muted);">Dựa trên 128 lượt đánh giá</p>
+          </div>
+          <div>
+            <p><strong>98%</strong> Khách hàng hài lòng và đề xuất mua sản phẩm này.</p>
+          </div>
+        </div>
+
+        <form class="comment-form" onsubmit="event.preventDefault(); AppStore.showToast('Gửi đánh giá thành công!'); this.reset();">
+          <h3>Viết Đánh Giá Của Bạn</h3>
+          <textarea placeholder="Chia sẻ cảm nhận về hiệu năng, camera, thời lượng pin..." required></textarea>
+          <button type="submit" class="btn btn-primary btn-sm" style="width: fit-content;">Gửi Đánh Giá</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <p>© 2026 PhoneShop Việt Nam. Semantic HTML5 & CSS3 thuần chuẩn SEO.</p>
+    </div>
+  </footer>
+
+  <script src="/js/app.js"></script>
+  <script src="/js/search.js"></script>
+  <script>
+    let currentProduct = null;
+    let selectedColor = null;
+    let selectedMemory = null;
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const urlParams = new URLSearchParams(window.location.search);
+      const id = urlParams.get('id') || 'p1';
+
+      const loadDetail = () => {
+        currentProduct = AppStore.products.find(p => p.id === id) || AppStore.products[0];
+        if (currentProduct) renderDetail(currentProduct);
+      };
+
+      if (AppStore.products && AppStore.products.length > 0) {
+        loadDetail();
+      } else {
+        document.addEventListener('appStoreInit', loadDetail);
+      }
+    });
+
+    function renderDetail(p) {
+      document.getElementById('detailPageTitle').textContent = `${p.name} - PhoneShop`;
+      document.getElementById('breadcrumbProductName').textContent = p.name;
+      document.getElementById('detailName').textContent = p.name;
+      document.getElementById('detailBrand').textContent = p.brand;
+      document.getElementById('detailRating').textContent = p.rating || '4.9';
+      document.getElementById('detailSold').textContent = p.sold || 100;
+      document.getElementById('detailPrice').textContent = AppStore.formatCurrency(p.price);
+      document.getElementById('detailOldPrice').textContent = p.oldPrice ? AppStore.formatCurrency(p.oldPrice) : '';
+      
+      const mainImg = document.getElementById('detailMainImg');
+      mainImg.src = p.image;
+      mainImg.alt = p.name;
+
+      // Gallery Thumbnails
+      const thumbsRow = document.getElementById('detailThumbsRow');
+      const galleryList = p.gallery && p.gallery.length ? p.gallery : [p.image];
+      thumbsRow.innerHTML = galleryList.map((imgUrl, idx) => `
+        <div class="thumb-item ${idx === 0 ? 'active' : ''}" onclick="changeMainImage('${imgUrl}', this)">
+          <img src="${imgUrl}" alt="Thumb" />
+        </div>
+      `).join('');
+
+      // Colors
+      const colors = p.colors || ['Titan Sa Mạc', 'Titan Tự Nhiên', 'Titan Đen'];
+      selectedColor = colors[0];
+      document.getElementById('colorChipsWrapper').innerHTML = colors.map((c, idx) => `
+        <button class="variant-chip-btn ${idx === 0 ? 'active' : ''}" onclick="selectVariant('color', '${c}', this)">${c}</button>
+      `).join('');
+
+      // Memory
+      const memories = [p.rom || '256 GB'];
+      selectedMemory = memories[0];
+      document.getElementById('memoryChipsWrapper').innerHTML = memories.map((m, idx) => `
+        <button class="variant-chip-btn ${idx === 0 ? 'active' : ''}" onclick="selectVariant('memory', '${m}', this)">${m}</button>
+      `).join('');
+
+      // Specs
+      document.getElementById('specScreen').textContent = p.screen || '6.7 inch';
+      document.getElementById('specChip').textContent = p.chip || 'Snapdragon / Apple A-series';
+      document.getElementById('specRam').textContent = p.ram || '8 GB';
+      document.getElementById('specRom').textContent = p.rom || '256 GB';
+      document.getElementById('specCamera').textContent = p.camera || '48 MP OIS';
+      document.getElementById('specBattery').textContent = p.battery || '5000 mAh';
+
+      document.getElementById('detailFullDescription').innerHTML = `<p>${p.description}</p>`;
+
+      // Buy Actions
+      document.getElementById('detailAddToCartBtn').onclick = () => {
+        AppStore.addToCart(p.id, 1, selectedColor, selectedMemory);
+      };
+
+      document.getElementById('detailBuyNowBtn').onclick = () => {
+        AppStore.addToCart(p.id, 1, selectedColor, selectedMemory);
+        window.location.href = '/cart.html';
+      };
+    }
+
+    function changeMainImage(url, el) {
+      document.getElementById('detailMainImg').src = url;
+      document.querySelectorAll('.thumb-item').forEach(t => t.classList.remove('active'));
+      el.classList.add('active');
+    }
+
+    function selectVariant(type, value, el) {
+      if (type === 'color') {
+        selectedColor = value;
+        el.parentElement.querySelectorAll('.variant-chip-btn').forEach(b => b.classList.remove('active'));
+        el.classList.add('active');
+      } else if (type === 'memory') {
+        selectedMemory = value;
+        el.parentElement.querySelectorAll('.variant-chip-btn').forEach(b => b.classList.remove('active'));
+        el.classList.add('active');
+      }
+    }
+
+    function switchDetailTab(tabId) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+
+      event.target.classList.add('active');
+      document.getElementById('tab-' + tabId).classList.add('active');
+    }
+  </script>
+</body>
+</html>

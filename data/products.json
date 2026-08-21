@@ -1,0 +1,1085 @@
+[
+  {
+    "id": "p1",
+    "name": "iPhone 16 Pro Max 256GB",
+    "brand": "Apple",
+    "price": 34990000,
+    "oldPrice": 37990000,
+    "discount": 8,
+    "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "8 GB",
+    "rom": "256 GB",
+    "chip": "Apple A18 Pro 3nm",
+    "battery": "4685 mAh (Sạc 30W, MagSafe 25W)",
+    "screen": "6.9 inch Super Retina XDR OLED 120Hz ProMotion",
+    "camera": "Chính 48MP + Góc siêu rộng 48MP + Tele 5x 12MP",
+    "colors": [
+      "Titan Sa Mạc",
+      "Titan Tự Nhiên",
+      "Titan Trắng",
+      "Titan Đen"
+    ],
+    "description": "iPhone 16 Pro Max sở hữu màn hình 6.9 inch lớn nhất từng có, khung vỏ Titan cấp độ 5 siêu bền nhẹ, trang bị nút Nút Điều Khiển Camera hoàn toàn mới và chip A18 Pro sức mạnh đỉnh cao.",
+    "rating": 4.9,
+    "sold": 1420,
+    "isNew": true,
+    "isHot": true,
+    "inStock": true,
+    "flashSale": true
+  },
+  {
+    "id": "p2",
+    "name": "Samsung Galaxy S25 Ultra 5G 512GB",
+    "brand": "Samsung",
+    "price": 33990000,
+    "oldPrice": 37490000,
+    "discount": 9,
+    "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1580910051074-3eb694886505?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "12 GB",
+    "rom": "512 GB",
+    "chip": "Snapdragon 8 Elite for Galaxy",
+    "battery": "5000 mAh (Sạc nhanh 45W)",
+    "screen": "6.8 inch Dynamic AMOLED 2X 120Hz Quad HD+",
+    "camera": "200MP + 50MP Góc Rộng + 50MP Tele 5x + 10MP Tele 3x",
+    "colors": [
+      "Xám Titan",
+      "Đen Titan",
+      "Xanh Titan",
+      "Bạc Titan"
+    ],
+    "description": "Siêu phẩm Flagship với thiết kế vát phẳng tinh tế, khung viền Titan cá tính, tích hợp bút S-Pen chuyên nghiệp cùng Galaxy AI thế hệ thứ 2 siêu thông minh.",
+    "rating": 4.8,
+    "sold": 980,
+    "isNew": true,
+    "isHot": true,
+    "inStock": true,
+    "flashSale": true
+  },
+  {
+    "id": "p3",
+    "name": "Xiaomi 15 Ultra 512GB",
+    "brand": "Xiaomi",
+    "price": 28990000,
+    "oldPrice": 31990000,
+    "discount": 9,
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "16 GB",
+    "rom": "512 GB",
+    "chip": "Snapdragon 8 Elite (3nm)",
+    "battery": "6000 mAh (Sạc nhanh 90W, Sạc không dây 80W)",
+    "screen": "6.73 inch AMOLED 2K 120Hz 3000 nits",
+    "camera": "Hệ thống Leica Quad Camera 200MP + 50MP + 50MP + 50MP",
+    "colors": [
+      "Đen Da Sinh Học",
+      "Trắng Gốm",
+      "Xanh Lục"
+    ],
+    "description": "Đỉnh cao nhiếp ảnh di động kết hợp cùng Leica huyền thoại. Cảm biến 1 inch thế hệ mới cùng ống kính tiềm vọng 200MP cho chất lượng ảnh chân thực hoàn hảo.",
+    "rating": 4.9,
+    "sold": 640,
+    "isNew": true,
+    "isHot": true,
+    "inStock": true,
+    "flashSale": true
+  },
+  {
+    "id": "p4",
+    "name": "OPPO Find X8 Pro 5G 512GB",
+    "brand": "OPPO",
+    "price": 27990000,
+    "oldPrice": 29990000,
+    "discount": 7,
+    "image": "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "16 GB",
+    "rom": "512 GB",
+    "chip": "MediaTek Dimensity 9400 (3nm)",
+    "battery": "5910 mAh (Sạc SUPERVOOC 80W)",
+    "screen": "6.78 inch AMOLED 1.5K 120Hz Cong 4 Cạnh",
+    "camera": "Hasselblad Dual Periscope 50MP x 4 Cảm biến",
+    "colors": [
+      "Trắng Ngọc Mới",
+      "Đen Không Gian"
+    ],
+    "description": "Camera Hasselblad hai ống kính tiềm vọng đầu tiên trên thế giới. Nút chụp ảnh nhanh phím bấm vật lý cùng dung lượng pin Glacier khủng 5910mAh.",
+    "rating": 4.8,
+    "sold": 520,
+    "isNew": true,
+    "isHot": true,
+    "inStock": true,
+    "flashSale": false
+  },
+  {
+    "id": "p5",
+    "name": "iPhone 15 Pro 128GB",
+    "brand": "Apple",
+    "price": 24990000,
+    "oldPrice": 28990000,
+    "discount": 14,
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "8 GB",
+    "rom": "128 GB",
+    "chip": "Apple A17 Pro",
+    "battery": "3274 mAh",
+    "screen": "6.1 inch Super Retina XDR OLED 120Hz",
+    "camera": "48MP + 12MP + 12MP Tele 3x",
+    "colors": [
+      "Titan Tự Nhiên",
+      "Titan Xanh",
+      "Titan Đen"
+    ],
+    "description": "Thiết kế Titan siêu nhẹ đẳng cấp, Nút Tác Vụ Action Button tùy chỉnh thông minh cùng cổng sạc USB-C tốc độ truyền dữ liệu nhanh chóng.",
+    "rating": 4.8,
+    "sold": 2300,
+    "isNew": false,
+    "isHot": true,
+    "inStock": true,
+    "flashSale": true
+  },
+  {
+    "id": "p6",
+    "name": "Samsung Galaxy Z Fold6 5G 256GB",
+    "brand": "Samsung",
+    "price": 38990000,
+    "oldPrice": 43990000,
+    "discount": 11,
+    "image": "https://images.unsplash.com/photo-1584006682522-dc17d6c0d963?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1584006682522-dc17d6c0d963?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "12 GB",
+    "rom": "256 GB",
+    "chip": "Snapdragon 8 Gen 3 for Galaxy",
+    "battery": "4400 mAh",
+    "screen": "Chính 7.6 inch Dynamic AMOLED 2X, Phụ 6.3 inch",
+    "camera": "50MP + 12MP + 10MP Tele",
+    "colors": [
+      "Xám Metal",
+      "Hồng Mới",
+      "Xanh Navy"
+    ],
+    "description": "Điện thoại gập mở mỏng nhẹ hơn bao giờ hết, vuông vức góc cạnh hiện đại tích hợp bộ tính năng AI thông minh và độ bền chuẩn Armor Aluminum.",
+    "rating": 4.7,
+    "sold": 410,
+    "isNew": true,
+    "isHot": true,
+    "inStock": true,
+    "flashSale": false
+  },
+  {
+    "id": "p7",
+    "name": "Vivo X200 Pro 5G 512GB",
+    "brand": "Vivo",
+    "price": 25990000,
+    "oldPrice": 28490000,
+    "discount": 9,
+    "image": "https://images.unsplash.com/photo-1533228876829-65c94e7b5025?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1533228876829-65c94e7b5025?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "16 GB",
+    "rom": "512 GB",
+    "chip": "MediaTek Dimensity 9400",
+    "battery": "6000 mAh (Sạc 90W)",
+    "screen": "6.78 inch AMOLED 1.5K 120Hz 4500 nits",
+    "camera": "Cảm biến ZEISS APO Tele 200MP + 50MP + 50MP",
+    "colors": [
+      "Xanh Biển Titan",
+      "Titan Tự Nhiên",
+      "Đen Huyền"
+    ],
+    "description": "Siêu phẩm chụp ảnh viễn vọng với camera ZEISS 200MP Telephoto APO đỉnh cao, xử lý chip đồ họa V3+ mượt mà ấn tượng.",
+    "rating": 4.9,
+    "sold": 380,
+    "isNew": true,
+    "isHot": true,
+    "inStock": true,
+    "flashSale": true
+  },
+  {
+    "id": "p8",
+    "name": "ASUS ROG Phone 9 Pro 512GB",
+    "brand": "ASUS",
+    "price": 29990000,
+    "oldPrice": 32990000,
+    "discount": 9,
+    "image": "https://images.unsplash.com/photo-1546054454-aa26e2b734c7?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1546054454-aa26e2b734c7?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "16 GB",
+    "rom": "512 GB",
+    "chip": "Snapdragon 8 Elite",
+    "battery": "5800 mAh (Sạc HyperCharge 65W)",
+    "screen": "6.78 inch FHD+ Samsung E6 AMOLED 185Hz",
+    "camera": "50MP Gimbal OIS + 13MP Góc Rộng + 32MP Tele 3x",
+    "colors": [
+      "Phantoms Black"
+    ],
+    "description": "Mãnh thú Gaming Phone đỉnh nhất thế giới với màn hình tần số quét 185Hz siêu mượt, mặt lưng LED AniMe Vision độc đáo và nút bấm AirTrigger chính xác.",
+    "rating": 4.9,
+    "sold": 290,
+    "isNew": true,
+    "isHot": true,
+    "inStock": true,
+    "flashSale": false
+  },
+  {
+    "id": "p9",
+    "name": "Realme GT 7 Pro 512GB",
+    "brand": "Realme",
+    "price": 18990000,
+    "oldPrice": 21990000,
+    "discount": 13,
+    "image": "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "16 GB",
+    "rom": "512 GB",
+    "chip": "Snapdragon 8 Elite (3nm)",
+    "battery": "6500 mAh Titan Battery (Sạc 120W)",
+    "screen": "6.78 inch Eco2 OLED Plus 120Hz 6000 nits",
+    "camera": "Sony IMX882 50MP + 50MP Tele 3x + 8MP Wide",
+    "colors": [
+      "Cam Thám Hiểm Hỏa Tinh",
+      "Xám Đô Thị"
+    ],
+    "description": "Quái vật hiệu năng giá cạnh tranh nhất phân khúc! Pin silicon-carbon 6500mAh kết hợp màn hình tiết kiệm điện Eco2 OLED sáng nhất thế giới.",
+    "rating": 4.8,
+    "sold": 750,
+    "isNew": true,
+    "isHot": true,
+    "inStock": true,
+    "flashSale": true
+  },
+  {
+    "id": "p10",
+    "name": "iPhone 16 Plus 128GB",
+    "brand": "Apple",
+    "price": 25990000,
+    "oldPrice": 27990000,
+    "discount": 7,
+    "image": "https://images.unsplash.com/photo-1556656793-08538906a9f8?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1556656793-08538906a9f8?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "8 GB",
+    "rom": "128 GB",
+    "chip": "Apple A18 (3nm)",
+    "battery": "4674 mAh",
+    "screen": "6.7 inch Super Retina XDR OLED",
+    "camera": "48MP Fusion + 12MP Ultrawide",
+    "colors": [
+      "Xanh Lưu Ly",
+      "Xanh Lục Bảo",
+      "Hồng",
+      "Trắng",
+      "Đen"
+    ],
+    "description": "Thời lượng pin siêu trâu vượt trội, thiết kế cụm camera dọc trẻ trung hỗ trợ quay video không gian Spatial Video cho Apple Vision Pro.",
+    "rating": 4.7,
+    "sold": 890,
+    "isNew": true,
+    "isHot": false,
+    "inStock": true,
+    "flashSale": false
+  },
+  {
+    "id": "p11",
+    "name": "Samsung Galaxy S24 FE 5G 128GB",
+    "brand": "Samsung",
+    "price": 14990000,
+    "oldPrice": 16990000,
+    "discount": 11,
+    "image": "https://images.unsplash.com/photo-1575695342320-d2d2d2f9b73f?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1575695342320-d2d2d2f9b73f?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "8 GB",
+    "rom": "128 GB",
+    "chip": "Exynos 2400e (4nm)",
+    "battery": "4700 mAh (Sạc 25W)",
+    "screen": "6.7 inch Dynamic AMOLED 2X 120Hz",
+    "camera": "50MP + 12MP Ultra Wide + 8MP Tele 3x",
+    "colors": [
+      "Xanh Mint",
+      "Vàng Chanh",
+      "Xám Mờ",
+      "Xanh Phong Cách"
+    ],
+    "description": "Trải nghiệm tính năng flagship nguyên bản với mức giá hấp dẫn. Tích hợp full bộ công cụ Galaxy AI sáng tạo vô tận.",
+    "rating": 4.6,
+    "sold": 1120,
+    "isNew": false,
+    "isHot": true,
+    "inStock": true,
+    "flashSale": true
+  },
+  {
+    "id": "p12",
+    "name": "Xiaomi 14T Pro 5G 512GB",
+    "brand": "Xiaomi",
+    "price": 16990000,
+    "oldPrice": 17990000,
+    "discount": 5,
+    "image": "https://images.unsplash.com/photo-1580910051074-3eb694886505?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1580910051074-3eb694886505?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "12 GB",
+    "rom": "512 GB",
+    "chip": "MediaTek Dimensity 9300+ (4nm)",
+    "battery": "5000 mAh (Sạc HyperCharge 120W)",
+    "screen": "6.67 inch AMOLED 144Hz 1.5K AI Display",
+    "camera": "Leica Summilux 50MP + 50MP Tele 2.6x + 12MP Wide",
+    "colors": [
+      "Xám Titan",
+      "Đen Titan",
+      "Xanh Titan"
+    ],
+    "description": "Chiến thần phân khúc tiệm cận cao cấp với màn hình 144Hz siêu nét, camera Leica chuyên nghiệp cùng công nghệ sạc cực nhanh 120W.",
+    "rating": 4.8,
+    "sold": 1540,
+    "isNew": true,
+    "isHot": true,
+    "inStock": true,
+    "flashSale": true
+  },
+  {
+    "id": "p13",
+    "name": "iPhone 13 128GB",
+    "brand": "Apple",
+    "price": 13490000,
+    "oldPrice": 15990000,
+    "discount": 15,
+    "image": "https://images.unsplash.com/photo-1632661674596-df8be070a5c5?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1632661674596-df8be070a5c5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "4 GB",
+    "rom": "128 GB",
+    "chip": "Apple A15 Bionic",
+    "battery": "3240 mAh",
+    "screen": "6.1 inch Super Retina XDR OLED",
+    "camera": "Kép 12MP góc rộng và siêu rộng",
+    "colors": [
+      "Chính Đêm",
+      "Ánh Thần",
+      "Xanh Dương",
+      "Hồng",
+      "Đỏ"
+    ],
+    "description": "Mẫu iPhone bán chạy quốc dân duy trì phong độ ấn tượng. Hiệu năng mượt mà ổn định lâu dài cùng thời lượng pin cải tiến.",
+    "rating": 4.8,
+    "sold": 5400,
+    "isNew": false,
+    "isHot": true,
+    "inStock": true,
+    "flashSale": false
+  },
+  {
+    "id": "p14",
+    "name": "POCO F6 Pro 5G 512GB",
+    "brand": "Poco",
+    "price": 12990000,
+    "oldPrice": 14990000,
+    "discount": 13,
+    "image": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "12 GB",
+    "rom": "512 GB",
+    "chip": "Snapdragon 8 Gen 2",
+    "battery": "5000 mAh (Sạc 120W)",
+    "screen": "6.67 inch WQHD+ AMOLED 120Hz 4000 nits",
+    "camera": "50MP Light Fusion 800 OIS + 8MP + 2MP",
+    "colors": [
+      "Đen Huyền Vũ",
+      "Trắng Băng Tuyết"
+    ],
+    "description": "Ông vương hiệu năng tầm trung sở hữu chip Snapdragon flagship, màn hình độ phân giải 2K sắc nét vượt trội mọi đối thủ.",
+    "rating": 4.7,
+    "sold": 1820,
+    "isNew": false,
+    "isHot": true,
+    "inStock": true,
+    "flashSale": true
+  },
+  {
+    "id": "p15",
+    "name": "OnePlus 13 5G 512GB",
+    "brand": "OnePlus",
+    "price": 23990000,
+    "oldPrice": 25990000,
+    "discount": 7,
+    "image": "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "16 GB",
+    "rom": "512 GB",
+    "chip": "Snapdragon 8 Elite",
+    "battery": "6000 mAh Glacier Battery (Sạc 100W)",
+    "screen": "6.82 inch 2K BOE X2 AMOLED 120Hz Quad Curved",
+    "camera": "Hasselblad 50MP + 50MP Tele 3x + 50MP Ultrawide",
+    "colors": [
+      "Xanh Dương Sương Mù",
+      "Đen Vân Gỗ",
+      "Trắng Tuyết"
+    ],
+    "description": "Sức mạnh không giới hạn với giao diện OxygenOS phản hồi mượt như nhung, chuẩn kháng nước chuẩn quân đội IP68/IP69.",
+    "rating": 4.9,
+    "sold": 310,
+    "isNew": true,
+    "isHot": true,
+    "inStock": true,
+    "flashSale": false
+  },
+  {
+    "id": "p16",
+    "name": "Google Pixel 9 Pro XL 256GB",
+    "brand": "Google",
+    "price": 27990000,
+    "oldPrice": 29990000,
+    "discount": 6,
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "16 GB",
+    "rom": "256 GB",
+    "chip": "Google Tensor G4 (4nm)",
+    "battery": "5060 mAh",
+    "screen": "6.8 inch Super Actua OLED 120Hz 3000 nits",
+    "camera": "50MP Main + 48MP Ultrawide + 48MP Tele 5x",
+    "colors": [
+      "Obsidian",
+      "Porcelain",
+      "Hazel",
+      "Rose Quartz"
+    ],
+    "description": "Trải nghiệm Android thuần khiết thông minh nhất với trợ lý Gemini Nano nâng cấp mạnh mẽ, chụp ảnh thuật toán AI không đối thủ.",
+    "rating": 4.8,
+    "sold": 430,
+    "isNew": true,
+    "isHot": true,
+    "inStock": true,
+    "flashSale": false
+  },
+  {
+    "id": "p17",
+    "name": "Honor Magic 7 Pro 5G 512GB",
+    "brand": "Honor",
+    "price": 24990000,
+    "oldPrice": 27990000,
+    "discount": 10,
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "16 GB",
+    "rom": "512 GB",
+    "chip": "Snapdragon 8 Elite",
+    "battery": "5850 mAh (Sạc 100W, Không dây 80W)",
+    "screen": "6.8 inch LTPO OLED 120Hz Bảo vệ mắt PWM 4320Hz",
+    "camera": "200MP Telephoto Periscope + 50MP Main Falcon + 50MP Wide",
+    "colors": [
+      "Xanh Nguyệt Quang",
+      "Đen Nhám",
+      "Trắng Tuyết"
+    ],
+    "description": "Công nghệ màn hình bảo vệ mắt đỉnh cao nhất thế giới, camera Falcon chụp khoảnh khắc chuyển động siêu nét trong chớp mắt.",
+    "rating": 4.8,
+    "sold": 220,
+    "isNew": true,
+    "isHot": false,
+    "inStock": true,
+    "flashSale": false
+  },
+  {
+    "id": "p18",
+    "name": "Samsung Galaxy A55 5G 128GB",
+    "brand": "Samsung",
+    "price": 9490000,
+    "oldPrice": 10990000,
+    "discount": 13,
+    "image": "https://images.unsplash.com/photo-1580910051074-3eb694886505?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1580910051074-3eb694886505?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "8 GB",
+    "rom": "128 GB",
+    "chip": "Exynos 1480 (4nm)",
+    "battery": "5000 mAh (Sạc 25W)",
+    "screen": "6.6 inch Super AMOLED 120Hz FHD+",
+    "camera": "50MP OIS + 12MP Super Wide + 5MP Macro",
+    "colors": [
+      "Xanh Iceblue",
+      "Tím Lilac",
+      "Đen Navy"
+    ],
+    "description": "Khung kim loại sang trọng chuẩn Knox Vault bảo mật phần cứng, thiết kế viền kim loại chắc chắn cùng độ bền kháng nước IP67.",
+    "rating": 4.7,
+    "sold": 3890,
+    "isNew": false,
+    "isHot": true,
+    "inStock": true,
+    "flashSale": true
+  },
+  {
+    "id": "p19",
+    "name": "Redmi Note 13 Pro 5G 256GB",
+    "brand": "Xiaomi",
+    "price": 6990000,
+    "oldPrice": 8490000,
+    "discount": 17,
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "8 GB",
+    "rom": "256 GB",
+    "chip": "Snapdragon 7s Gen 2 (4nm)",
+    "battery": "5100 mAh (Sạc Turbo 67W)",
+    "screen": "6.67 inch AMOLED 1.5K 120Hz",
+    "camera": "200MP OIS Siêu Nét + 8MP + 2MP",
+    "colors": [
+      "Đen Bán Dạ",
+      "Xanh Ngọc Bích",
+      "Tím Cực Quang"
+    ],
+    "description": "Màn hình 1.5K đẹp xuất sắc, camera 200MP bắt trọn mọi chi tiết sắc nét trong tầm giá quốc dân phổ thông.",
+    "rating": 4.8,
+    "sold": 6200,
+    "isNew": false,
+    "isHot": true,
+    "inStock": true,
+    "flashSale": true
+  },
+  {
+    "id": "p20",
+    "name": "OPPO Reno12 Pro 5G 512GB",
+    "brand": "OPPO",
+    "price": 15990000,
+    "oldPrice": 17990000,
+    "discount": 11,
+    "image": "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "12 GB",
+    "rom": "512 GB",
+    "chip": "MediaTek Dimensity 7300-Energy",
+    "battery": "5000 mAh (Sạc SUPERVOOC 80W)",
+    "screen": "6.7 inch AMOLED 120Hz Cong 3D",
+    "camera": "50MP Sony LYT-600 OIS + 50MP Tele 2x + 8MP Ultrawide",
+    "colors": [
+      "Bạc Dải Ngân Hà",
+      "Nâu Tinh Vân"
+    ],
+    "description": "Chuyên gia chân dung AI đỉnh cao, thiết kế dòng chảy bạc tương lai chống va đập cực tốt với kính Gorilla Glass 7i.",
+    "rating": 4.7,
+    "sold": 1250,
+    "isNew": true,
+    "isHot": true,
+    "inStock": true,
+    "flashSale": false
+  },
+  {
+    "id": "p21",
+    "name": "vivo V40 5G 256GB",
+    "brand": "Vivo",
+    "price": 12990000,
+    "oldPrice": 13990000,
+    "discount": 7,
+    "image": "https://images.unsplash.com/photo-1533228876829-65c94e7b5025?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1533228876829-65c94e7b5025?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "12 GB",
+    "rom": "256 GB",
+    "chip": "Snapdragon 7 Gen 3",
+    "battery": "5500 mAh BlueVolt (Sạc FlashCharge 80W)",
+    "screen": "6.78 inch AMOLED 1.5K 120Hz",
+    "camera": "Kép 50MP Chụp Ảnh Chân Dung Chuyên Nghiệp ZEISS",
+    "colors": [
+      "Xanh Sông Băng",
+      "Bạc Bạch Kim",
+      "Đen Ánh Kim"
+    ],
+    "description": "Kết hợp cùng ZEISS đưa công nghệ chân dung studio vào túi bạn. Pin 5500mAh nhưng thân máy siêu mỏng chỉ 7.58mm.",
+    "rating": 4.7,
+    "sold": 890,
+    "isNew": true,
+    "isHot": false,
+    "inStock": true,
+    "flashSale": false
+  },
+  {
+    "id": "p22",
+    "name": "Realme 13 Pro+ 5G 256GB",
+    "brand": "Realme",
+    "price": 11490000,
+    "oldPrice": 12990000,
+    "discount": 11,
+    "image": "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "12 GB",
+    "rom": "256 GB",
+    "chip": "Snapdragon 7s Gen 2",
+    "battery": "5200 mAh (Sạc SUPERVOOC 80W)",
+    "screen": "6.7 inch Curved OLED 120Hz Pro-XDR",
+    "camera": "50MP Sony LYT-701 OIS + 50MP Periscope Tele Sony LYT-600 3x",
+    "colors": [
+      "Vàng Monet",
+      "Xanh Monet"
+    ],
+    "description": "Thiết kế lấy cảm hứng từ bức tranh danh họa Claude Monet. trang bị ống kính tiềm vọng tele 3x đỉnh cao tầm trung.",
+    "rating": 4.6,
+    "sold": 670,
+    "isNew": true,
+    "isHot": false,
+    "inStock": true,
+    "flashSale": false
+  },
+  {
+    "id": "p23",
+    "name": "iPhone 14 Pro Max 128GB",
+    "brand": "Apple",
+    "price": 26490000,
+    "oldPrice": 29990000,
+    "discount": 11,
+    "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "6 GB",
+    "rom": "128 GB",
+    "chip": "Apple A16 Bionic",
+    "battery": "4323 mAh",
+    "screen": "6.7 inch Super Retina XDR OLED Dynamic Island 120Hz",
+    "camera": "48MP + 12MP + 12MP Tele 3x",
+    "colors": [
+      "Tím Đậm",
+      "Vàng",
+      "Bạc",
+      "Đen Không Gian"
+    ],
+    "description": "Khởi đầu kỷ nguyên Dynamic Island độc đáo, màn hình Always-On Display sang trọng cùng camera 48MP sắc nét.",
+    "rating": 4.9,
+    "sold": 4120,
+    "isNew": false,
+    "isHot": true,
+    "inStock": true,
+    "flashSale": false
+  },
+  {
+    "id": "p24",
+    "name": "Samsung Galaxy Z Flip6 5G 256GB",
+    "brand": "Samsung",
+    "price": 23990000,
+    "oldPrice": 28990000,
+    "discount": 17,
+    "image": "https://images.unsplash.com/photo-1584006682522-dc17d6c0d963?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1584006682522-dc17d6c0d963?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "12 GB",
+    "rom": "256 GB",
+    "chip": "Snapdragon 8 Gen 3 for Galaxy",
+    "battery": "4000 mAh",
+    "screen": "Chính 6.7 inch FHD+ Dynamic AMOLED 2X, Phụ 3.4 inch Flex Window",
+    "camera": "50MP Nâng cấp sắc nét + 12MP Ultrawide",
+    "colors": [
+      "Xanh Mint",
+      "Vàng Solar",
+      "Xám Metal",
+      "Xanh Móc Câu"
+    ],
+    "description": "Gập mở phong cách thời trang dẫn đầu. Camera 50MP cực sắc nét tích hợp FlexCam AI tự động canh chỉnh khung hình.",
+    "rating": 4.8,
+    "sold": 1580,
+    "isNew": true,
+    "isHot": true,
+    "inStock": true,
+    "flashSale": true
+  },
+  {
+    "id": "p25",
+    "name": "Xiaomi Poco X6 Pro 5G 256GB",
+    "brand": "Poco",
+    "price": 8490000,
+    "oldPrice": 9990000,
+    "discount": 15,
+    "image": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "8 GB",
+    "rom": "256 GB",
+    "chip": "MediaTek Dimensity 8300-Ultra (4nm)",
+    "battery": "5000 mAh (Sạc 67W)",
+    "screen": "6.67 inch CrystalRes 1.5K Flow AMOLED 120Hz",
+    "camera": "64MP OIS + 8MP + 2MP",
+    "colors": [
+      "Vàng POCO",
+      "Đen Hسط",
+      "Xám"
+    ],
+    "description": "Vua chiến game quốc dân với điểm AnTuTu vượt mốc 1.4 triệu điểm trong tầm giá phổ thông ấn tượng.",
+    "rating": 4.8,
+    "sold": 3410,
+    "isNew": false,
+    "isHot": true,
+    "inStock": true,
+    "flashSale": true
+  },
+  {
+    "id": "p26",
+    "name": "iPhone 15 128GB",
+    "brand": "Apple",
+    "price": 18990000,
+    "oldPrice": 21990000,
+    "discount": 13,
+    "image": "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "6 GB",
+    "rom": "128 GB",
+    "chip": "Apple A16 Bionic",
+    "battery": "3349 mAh",
+    "screen": "6.1 inch Super Retina XDR OLED Dynamic Island",
+    "camera": "48MP Main 2x Tele + 12MP Ultrawide",
+    "colors": [
+      "Hồng Pastel",
+      "Xanh Lá",
+      "Vàng",
+      "Xanh Dương",
+      "Đen"
+    ],
+    "description": "Mặt lưng kính pha màu mịn mượt, trang bị Dynamic Island thời thượng cùng camera 48MP độ phân giải siêu cao.",
+    "rating": 4.8,
+    "sold": 3100,
+    "isNew": false,
+    "isHot": true,
+    "inStock": true,
+    "flashSale": false
+  },
+  {
+    "id": "p27",
+    "name": "Samsung Galaxy A35 5G 128GB",
+    "brand": "Samsung",
+    "price": 7490000,
+    "oldPrice": 8290000,
+    "discount": 9,
+    "image": "https://images.unsplash.com/photo-1575695342320-d2d2d2f9b73f?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1575695342320-d2d2d2f9b73f?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "8 GB",
+    "rom": "128 GB",
+    "chip": "Exynos 1380 (5nm)",
+    "battery": "5000 mAh (Sạc 25W)",
+    "screen": "6.6 inch Super AMOLED 120Hz FHD+",
+    "camera": "50MP OIS + 8MP + 5MP",
+    "colors": [
+      "Xanh Iceblue",
+      "Vàng Lemon",
+      "Đen Navy"
+    ],
+    "description": "Thiết kế Key Island hiện đại, mặt lưng kính sang trọng, tích hợp Samsung Knox Vault an toàn tuyệt đối.",
+    "rating": 4.6,
+    "sold": 2150,
+    "isNew": false,
+    "isHot": false,
+    "inStock": true,
+    "flashSale": false
+  },
+  {
+    "id": "p28",
+    "name": "OPPO A3 Pro 5G 256GB",
+    "brand": "OPPO",
+    "price": 6490000,
+    "oldPrice": 7290000,
+    "discount": 10,
+    "image": "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "8 GB",
+    "rom": "256 GB",
+    "chip": "MediaTek Dimensity 6300",
+    "battery": "5100 mAh (Sạc SUPERVOOC 45W)",
+    "screen": "6.67 inch LCD 120Hz Kháng Nước IP54",
+    "camera": "50MP Main AI + 2MP Depth",
+    "colors": [
+      "Xanh Tinh Vân",
+      "Đen Thạch Anh"
+    ],
+    "description": "Độ bền siêu cấp chuẩn quân đội chống va đập, màn hình kháng nước chạm tay ướt vẫn lướt mượt mà.",
+    "rating": 4.5,
+    "sold": 1940,
+    "isNew": false,
+    "isHot": false,
+    "inStock": true,
+    "flashSale": false
+  },
+  {
+    "id": "p29",
+    "name": "Xiaomi Redmi 13C 128GB",
+    "brand": "Xiaomi",
+    "price": 3090000,
+    "oldPrice": 3490000,
+    "discount": 11,
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "6 GB",
+    "rom": "128 GB",
+    "chip": "MediaTek Helio G85",
+    "battery": "5000 mAh (Sạc 18W)",
+    "screen": "6.74 inch HD+ 90Hz",
+    "camera": "50MP AI Triple Camera",
+    "colors": [
+      "Đen Bán Dạ",
+      "Xanh Hải Quân",
+      "Xanh Lục Bảo"
+    ],
+    "description": "Màn hình lớn 90Hz vuốt mượt, camera 50MP nét căng trong tầm giá dưới 3 triệu cực kỳ tiết kiệm.",
+    "rating": 4.5,
+    "sold": 8900,
+    "isNew": false,
+    "isHot": false,
+    "inStock": true,
+    "flashSale": true
+  },
+  {
+    "id": "p30",
+    "name": "Samsung Galaxy M55 5G 256GB",
+    "brand": "Samsung",
+    "price": 9990000,
+    "oldPrice": 11490000,
+    "discount": 13,
+    "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "12 GB",
+    "rom": "256 GB",
+    "chip": "Snapdragon 7 Gen 1 (4nm)",
+    "battery": "5000 mAh (Sạc siêu nhanh 45W)",
+    "screen": "6.7 inch Super AMOLED+ 120Hz 1000 nits",
+    "camera": "50MP OIS + 8MP + 2MP / Selfie 50MP",
+    "colors": [
+      "Xanh Băng Tinh",
+      "Đen Đêm"
+    ],
+    "description": "Mãnh thú M-series mỏng nhẹ vượt trội, sạc nhanh 45W đột phá cùng camera selfie 50MP nét chuẩn nét.",
+    "rating": 4.6,
+    "sold": 1100,
+    "isNew": false,
+    "isHot": false,
+    "inStock": true,
+    "flashSale": false
+  },
+  {
+    "id": "p31",
+    "name": "iPhone 12 64GB",
+    "brand": "Apple",
+    "price": 10990000,
+    "oldPrice": 12990000,
+    "discount": 15,
+    "image": "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "4 GB",
+    "rom": "64 GB",
+    "chip": "Apple A14 Bionic",
+    "battery": "2815 mAh",
+    "screen": "6.1 inch Super Retina XDR OLED",
+    "camera": "Kép 12MP góc rộng và góc siêu rộng",
+    "colors": [
+      "Xanh Dương",
+      "Trắng",
+      "Đen",
+      "Xanh Ngọc",
+      "Tím"
+    ],
+    "description": "Lựa chọn iPhone màn hình OLED giá siêu êm. Hỗ trợ kết nối mạng 5G tốc độ cao cùng thiết kế vuông vắn hợp mốt.",
+    "rating": 4.7,
+    "sold": 6700,
+    "isNew": false,
+    "isHot": false,
+    "inStock": true,
+    "flashSale": false
+  },
+  {
+    "id": "p32",
+    "name": "ASUS ROG Phone 8 Pro 512GB",
+    "brand": "ASUS",
+    "price": 25990000,
+    "oldPrice": 28990000,
+    "discount": 10,
+    "image": "https://images.unsplash.com/photo-1546054454-aa26e2b734c7?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1546054454-aa26e2b734c7?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "16 GB",
+    "rom": "512 GB",
+    "chip": "Snapdragon 8 Gen 3",
+    "battery": "5500 mAh (Sạc 65W, Không dây 15W)",
+    "screen": "6.78 inch Flexible AMOLED 165Hz",
+    "camera": "50MP Gimbal OIS 3.0 + 32MP Tele 3x + 13MP Ultra Wide",
+    "colors": [
+      "Phantom Black"
+    ],
+    "description": "Sự lột xác hoàn hảo từ gaming thuần túy sang thiết kế hàng ngày mỏng nhẹ thanh lịch nhưng hiệu năng tối thượng.",
+    "rating": 4.9,
+    "sold": 380,
+    "isNew": false,
+    "isHot": true,
+    "inStock": true,
+    "flashSale": false
+  },
+  {
+    "id": "p33",
+    "name": "Vivo Y200 5G 256GB",
+    "brand": "Vivo",
+    "price": 6790000,
+    "oldPrice": 7490000,
+    "discount": 9,
+    "image": "https://images.unsplash.com/photo-1533228876829-65c94e7b5025?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1533228876829-65c94e7b5025?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "8 GB",
+    "rom": "256 GB",
+    "chip": "Snapdragon 4 Gen 1",
+    "battery": "4800 mAh (Sạc 44W)",
+    "screen": "6.67 inch AMOLED 120Hz Smart Aura Light",
+    "camera": "64MP OIS Aura Light Smart Screen",
+    "colors": [
+      "Cam Kim Cương",
+      "Xanh Rừng"
+    ],
+    "description": "Vòng sáng Aura Light thông minh hỗ trợ chụp ảnh đêm chuyên nghiệp rực rỡ, thiết kế siêu mỏng 7.69mm.",
+    "rating": 4.5,
+    "sold": 1420,
+    "isNew": false,
+    "isHot": false,
+    "inStock": true,
+    "flashSale": false
+  },
+  {
+    "id": "p34",
+    "name": "Realme C67 128GB",
+    "brand": "Realme",
+    "price": 4290000,
+    "oldPrice": 4890000,
+    "discount": 12,
+    "image": "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "8 GB",
+    "rom": "128 GB",
+    "chip": "Snapdragon 685 (6nm)",
+    "battery": "5000 mAh (Sạc SUPERVOOC 33W)",
+    "screen": "6.72 inch FHD+ 90Hz Mini Capsule 2.0",
+    "camera": "108MP 3x In-sensor Zoom",
+    "colors": [
+      "Xanh Sóng Sánh",
+      "Đen Đá"
+    ],
+    "description": "Camera 108MP đỉnh cao tầm giá rẻ, tính năng Mini Capsule 2.0 tương tác thông minh như Dynamic Island.",
+    "rating": 4.6,
+    "sold": 2890,
+    "isNew": false,
+    "isHot": false,
+    "inStock": true,
+    "flashSale": true
+  },
+  {
+    "id": "p35",
+    "name": "Honor 200 Pro 5G 512GB",
+    "brand": "Honor",
+    "price": 17990000,
+    "oldPrice": 19990000,
+    "discount": 10,
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "12 GB",
+    "rom": "512 GB",
+    "chip": "Snapdragon 8s Gen 3 (4nm)",
+    "battery": "5200 mAh Silicon-Carbon (Sạc 100W)",
+    "screen": "6.78 inch Quad-Curved OLED 120Hz 4000 nits",
+    "camera": "50MP Harcourt Studio Portrait + 50MP Tele 2.5x + 12MP Wide",
+    "colors": [
+      "Trắng Ngọc",
+      "Đen Thạch Anh",
+      "Xanh Biển"
+    ],
+    "description": "Chân dung Studio Harcourt Paris trứ danh thế giới ngay trên điện thoại, trang bị pin Silicon-Carbon tiên tiến.",
+    "rating": 4.8,
+    "sold": 540,
+    "isNew": true,
+    "isHot": false,
+    "inStock": true,
+    "flashSale": false
+  },
+  {
+    "id": "p36",
+    "name": "OnePlus Nord 4 5G 256GB",
+    "brand": "OnePlus",
+    "price": 11990000,
+    "oldPrice": 13490000,
+    "discount": 11,
+    "image": "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=600&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "ram": "12 GB",
+    "rom": "256 GB",
+    "chip": "Snapdragon 7+ Gen 3 (4nm)",
+    "battery": "5500 mAh (Sạc SUPERVOOC 100W)",
+    "screen": "6.74 inch Super Fluid AMOLED 120Hz Ultra Bright",
+    "camera": "50MP Sony LYT-600 OIS + 8MP Ultrawide",
+    "colors": [
+      "Bạc Kim Loại",
+      "Xanh Đen Oasis"
+    ],
+    "description": "Điện thoại 5G khung nhôm Unibody nguyên khối duy nhất hiện nay! Cực kỳ bền bỉ và hiện đại cá tính.",
+    "rating": 4.7,
+    "sold": 620,
+    "isNew": true,
+    "isHot": false,
+    "inStock": true,
+    "flashSale": false
+  }
+]

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi" itemscope itemtype="https://schema.org/WebPage">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đăng Ký Tài Khoản Mới - PhoneShop</title>
+
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/auth.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+  <link rel="stylesheet" href="/css/animation.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container main-header-content">
+      <a href="/index.html" class="brand-logo"><mark>PHONE</mark>SHOP</a>
+      <a href="/index.html" style="font-size: 0.9375rem; color: var(--text-muted);">← Trang chủ</a>
+    </div>
+  </header>
+
+  <main class="container auth-container-wrapper">
+    <article class="auth-card">
+      <header class="auth-header">
+        <h1>Tạo Tài Khoản Mới</h1>
+        <p>Tham gia cộng đồng PhoneShop để nhận ưu đãi thành viên</p>
+      </header>
+
+      <nav class="auth-toggle-tabs">
+        <a href="/login.html" class="auth-tab-btn">Đăng Nhập</a>
+        <a href="/register.html" class="auth-tab-btn active">Đăng Ký</a>
+      </nav>
+
+      <form id="registerForm">
+        <div class="form-group">
+          <label for="regName">Họ và tên *</label>
+          <input type="text" id="regName" placeholder="Nguyễn Văn An" required />
+        </div>
+
+        <div class="form-group">
+          <label for="regEmail">Địa chỉ Email *</label>
+          <input type="email" id="regEmail" placeholder="nguyenvanan@gmail.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="regPhone">Số điện thoại *</label>
+          <input type="tel" id="regPhone" placeholder="0912345678" required />
+        </div>
+
+        <div class="form-group">
+          <label for="regPassword">Mật khẩu *</label>
+          <input type="password" id="regPassword" placeholder="••••••••" required />
+        </div>
+
+        <div class="form-group">
+          <label for="regConfirmPassword">Xác nhận mật khẩu *</label>
+          <input type="password" id="regConfirmPassword" placeholder="••••••••" required />
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg" style="width: 100%; margin-top: 1rem;">
+          ĐĂNG KÝ NGAY
+        </button>
+      </form>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <p>© 2026 PhoneShop Việt Nam. Semantic HTML5 & CSS3 thuần chuẩn SEO.</p>
+    </div>
+  </footer>
+
+  <script src="/js/app.js"></script>
+  <script src="/js/register.js"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="vi" itemscope itemtype="https://schema.org/WebPage">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Giỏ Hàng Của Bạn - PhoneShop</title>
+
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/cart.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+  <link rel="stylesheet" href="/css/animation.css" />
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <aside class="top-bar">
+    <div class="container">
+      <span>🎉 Giao hàng nhanh hỏa tốc 1H miễn phí toàn quốc!</span>
+    </div>
+  </aside>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container main-header-content">
+      <a href="/index.html" class="brand-logo"><mark>PHONE</mark>SHOP</a>
+      <nav class="header-actions">
+        <a href="/products.html" class="btn btn-outline btn-sm">← Tiếp tục mua sắm</a>
+        <a href="/profile.html" class="user-nav-profile">
+          <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=100&auto=format&fit=crop&q=80" alt="Avatar" class="user-avatar-img" id="userNavAvatar" />
+          <span id="userNavName">Tài khoản</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb-nav">
+      <ol>
+        <li><a href="/index.html">Trang chủ</a></li>
+        <li><span>Giỏ hàng</span></li>
+      </ol>
+    </nav>
+
+    <!-- Empty State -->
+    <section id="cartEmptyState" style="display: none; text-align: center; padding: 4rem 1rem; background: #fff; border-radius: 16px; margin: 2rem 0;">
+      <div style="font-size: 4rem; margin-bottom: 1rem;">🛒</div>
+      <h2 style="font-size: 1.5rem; font-weight: 800; color: var(--secondary);">Giỏ hàng của bạn đang trống</h2>
+      <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Hãy khám phá thêm hàng trăm điện thoại hot nhất hôm nay!</p>
+      <a href="/products.html" class="btn btn-primary">Khám Phá Sản Phẩm Ngay</a>
+    </section>
+
+    <!-- Cart Main Grid -->
+    <section class="cart-layout" id="cartMainContent">
+      <article class="cart-items-container">
+        <h1 style="font-size: 1.5rem; font-weight: 800; margin-bottom: 1.25rem;">Giỏ Hàng Của Bạn</h1>
+        
+        <table class="cart-table">
+          <thead>
+            <tr>
+              <th>Sản phẩm</th>
+              <th>Đơn giá</th>
+              <th>Số lượng</th>
+              <th>Thành tiền</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="cartTableBody">
+            <!-- Dynamically populated via cart.js -->
+          </tbody>
+        </table>
+      </article>
+
+      <!-- Cart Summary Card Sidebar -->
+      <aside class="cart-summary-card">
+        <h2 class="summary-title">Tóm Tắt Đơn Hàng</h2>
+
+        <div class="summary-row">
+          <span>Tạm tính:</span>
+          <strong id="cartSubtotal">0₫</strong>
+        </div>
+
+        <div class="summary-row">
+          <span>Giảm giá Voucher:</span>
+          <strong id="cartDiscount" style="color: var(--success);">-0₫</strong>
+        </div>
+
+        <div class="summary-row">
+          <span>Phí vận chuyển:</span>
+          <span style="color: var(--success); font-weight: 700;">Miễn phí</span>
+        </div>
+
+        <!-- Coupon Input -->
+        <form class="coupon-form" onsubmit="event.preventDefault();">
+          <input type="text" id="couponInput" placeholder="Nhập mã PHONESHOP10" />
+          <button type="button" class="btn btn-secondary btn-sm" id="applyCouponBtn">Áp dụng</button>
+        </form>
+
+        <div class="summary-row total-row">
+          <span>Tổng tiền:</span>
+          <span id="cartGrandTotal">0₫</span>
+        </div>
+
+        <a href="/checkout.html" class="btn btn-primary btn-lg" style="width: 100%; margin-top: 1.25rem;">
+          TIẾN HÀNH THANH TOÁN
+        </a>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <p>© 2026 PhoneShop Việt Nam. Semantic HTML5 & CSS3 thuần chuẩn SEO.</p>
+    </div>
+  </footer>
+
+  <script src="/js/app.js"></script>
+  <script src="/js/cart.js"></script>
+</body>
+</html>
